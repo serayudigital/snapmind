@@ -1,0 +1,17 @@
+{
+  "layer": "performance",
+  "question": "How are counts read without inventing benchmarks?",
+  "rules": [
+    "Compare your rows to each other, per 1,000 views",
+    "Exits and unfollows are costs shown beside winners",
+    "Small samples are named small, not concluded from",
+    "Draft scores are checked against outcomes you counted"
+  ],
+  "metrics": [
+    "views",
+    "replies",
+    "shares",
+    "follows",
+    "exits"
+  ]
+}

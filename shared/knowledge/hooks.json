@@ -1,0 +1,29 @@
+{
+  "families": [
+    {
+      "name": "real-moment",
+      "shape": "The thing already happening, named plainly",
+      "example": "The kiln just cracked. Watch."
+    },
+    {
+      "name": "before-after",
+      "shape": "State before, promise the after in this sequence",
+      "example": "This shelf at 8am. Wait for 9."
+    },
+    {
+      "name": "question",
+      "shape": "One question a friend can answer in a reply",
+      "example": "Team glaze or team raw clay?"
+    },
+    {
+      "name": "number",
+      "shape": "A counted number the team can stand behind",
+      "example": "Three mugs survived. Two did not."
+    },
+    {
+      "name": "confession",
+      "shape": "The honest small failure first",
+      "example": "I priced this wrong yesterday."
+    }
+  ]
+}

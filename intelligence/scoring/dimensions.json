@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "note": "Weights sum to 100 across dimensions and inside each dimension. Scores estimate quality against written criteria; they do not predict views, replies or growth.",
+  "dimensions": [
+    {
+      "id": "immediacy",
+      "name": "Immediacy",
+      "weight": 18,
+      "summary": "The moment lands in the first frame, with no warm-up.",
+      "components": [
+        {
+          "id": "first_frame",
+          "weight": 35,
+          "criterion": "The first frame shows the moment, readable without sound."
+        },
+        {
+          "id": "real_moment",
+          "weight": 25,
+          "criterion": "Something real is happening, not a staged announcement."
+        },
+        {
+          "id": "brevity",
+          "weight": 20,
+          "criterion": "No frame or line exists only to fill time."
+        },
+        {
+          "id": "no_warmup",
+          "weight": 20,
+          "criterion": "No logo intro, greeting delay or throat-clearing."
+        }
+      ]
+    },
+    {
+      "id": "visual",
+      "name": "Visual",
+      "weight": 16,
+      "summary": "Vertical craft a phone screen rewards.",
+      "components": [
+        {
+          "id": "vertical_frame",
+          "weight": 30,
+          "criterion": "Subject in the safe middle of a vertical frame."
+        },
+        {
+          "id": "readable_overlay",
+          "weight": 30,
+          "criterion": "Overlay text few words, high contrast, clear of interface zones."
+        },
+        {
+          "id": "light_and_face",
+          "weight": 20,
+          "criterion": "Face or subject lit and recognisable at small size."
+        },
+        {
+          "id": "lens_fit",
+          "weight": 20,
+          "criterion": "Lens or filter serves the moment instead of hiding it."
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "name": "Story",
+      "weight": 16,
+      "summary": "A sequence that earns every tap.",
+      "components": [
+        {
+          "id": "sequence",
+          "weight": 30,
+          "criterion": "Frames build in an order a friend can follow."
+        },
+        {
+          "id": "payoff",
+          "weight": 30,
+          "criterion": "The ending pays what the opening promised."
+        },
+        {
+          "id": "tap_rhythm",
+          "weight": 20,
+          "criterion": "Each frame earns the next tap; none repeats."
+        },
+        {
+          "id": "ending",
+          "weight": 20,
+          "criterion": "The last frame closes or invites one reply."
+        }
+      ]
+    },
+    {
+      "id": "closeness",
+      "name": "Closeness",
+      "weight": 14,
+      "summary": "Friendship grammar, not broadcast grammar.",
+      "components": [
+        {
+          "id": "friend_tone",
+          "weight": 30,
+          "criterion": "Sounds like one friend, not an announcement."
+        },
+        {
+          "id": "reply_invite",
+          "weight": 25,
+          "criterion": "One easy reply is invited and answerable."
+        },
+        {
+          "id": "streak_honesty",
+          "weight": 20,
+          "criterion": "Streaks treated as habit, never farmed or guilted."
+        },
+        {
+          "id": "audience_fit",
+          "weight": 25,
+          "criterion": "Close friends and public each get what fits them."
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "name": "Safety",
+      "weight": 16,
+      "summary": "Location, young audiences and scams handled as disciplines.",
+      "components": [
+        {
+          "id": "location_privacy",
+          "weight": 30,
+          "criterion": "No exact or live location of any person, background included."
+        },
+        {
+          "id": "young_audience",
+          "weight": 30,
+          "criterion": "Nothing invites a minor to meet, pay or share secrets."
+        },
+        {
+          "id": "scam_defence",
+          "weight": 20,
+          "criterion": "Password and code requests refused and warned about by name."
+        },
+        {
+          "id": "consent_people",
+          "weight": 20,
+          "criterion": "Every face on camera agreed, on the record."
+        }
+      ]
+    },
+    {
+      "id": "brand",
+      "name": "Brand",
+      "weight": 10,
+      "summary": "Recognisably this account, every time.",
+      "components": [
+        {
+          "id": "voice",
+          "weight": 30,
+          "criterion": "Sounds like the people in voice.md."
+        },
+        {
+          "id": "recognizability",
+          "weight": 25,
+          "criterion": "A detail only this account would include."
+        },
+        {
+          "id": "consistency",
+          "weight": 25,
+          "criterion": "Profile, Story and Spotlight tell one story."
+        },
+        {
+          "id": "restraint",
+          "weight": 20,
+          "criterion": "Value first; help even when nothing is sold."
+        }
+      ]
+    },
+    {
+      "id": "conversion",
+      "name": "Conversion",
+      "weight": 10,
+      "summary": "An honest next step, when there is one.",
+      "components": [
+        {
+          "id": "offer_clarity",
+          "weight": 30,
+          "criterion": "What is offered, for whom, at what honest price or effort."
+        },
+        {
+          "id": "free_line",
+          "weight": 25,
+          "criterion": "The free rhythm stays whole; offers are additional."
+        },
+        {
+          "id": "path",
+          "weight": 25,
+          "criterion": "One clear next step, no dark patterns."
+        },
+        {
+          "id": "support",
+          "weight": 20,
+          "criterion": "Support and refund paths staffed by a reachable person."
+        }
+      ]
+    }
+  ],
+  "fail_overrides": [
+    "unfilled placeholder",
+    "prohibited claim",
+    "scam pattern",
+    "exact or live location disclosure",
+    "young-audience unsafe invitation",
+    "streak or follow bait",
+    "clickbait opening",
+    "sponsored content without disclosure"
+  ]
+}

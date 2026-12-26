@@ -1,0 +1,17 @@
+{
+  "layer": "hooks",
+  "question": "What must the first frame and first line carry?",
+  "rules": [
+    "The moment itself, not an announcement of it",
+    "Readable without sound, in about a second",
+    "A promise this sequence actually pays",
+    "No clickbait the payoff cannot cash"
+  ],
+  "families": [
+    "real-moment",
+    "before-after",
+    "question",
+    "number",
+    "confession"
+  ]
+}

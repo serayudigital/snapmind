@@ -1,0 +1,11 @@
+{
+  "layer": "seo",
+  "question": "How is this account found inside Snapchat?",
+  "rules": [
+    "Username and display name say who and what",
+    "Spotlight captions name the topic in plain words",
+    "Saved Stories titled like the questions strangers ask",
+    "No keyword stuffing in captions or bio"
+  ],
+  "note": "Discovery wording, not a ranking promise."
+}

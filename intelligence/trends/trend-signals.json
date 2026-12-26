@@ -1,0 +1,11 @@
+{
+  "layer": "trends",
+  "question": "Which signals can the team observe by hand?",
+  "rules": [
+    "Sounds and lenses friends actually send you",
+    "Spotlight topics in your niche, watched manually",
+    "Reply language copied from real chats, with consent",
+    "A trend is used only when it fits a pillar"
+  ],
+  "note": "No scraping. Observation notes are the team's own."
+}

@@ -1,0 +1,24 @@
+{
+  "author": {
+    "name": "Serayu Digital",
+    "url": "https://github.com/serayudigital"
+  },
+  "description": "Snapchat intelligence and agent skills for Claude: a brand-memory-backed orchestrator, seven-dimension scoring for immediacy, visual craft, story, closeness and safety, Snaps, Stories, Spotlight, lenses, and a quality control pipeline that runs before anything ships.",
+  "homepage": "https://github.com/serayudigital/snapmind",
+  "keywords": [
+    "snapchat",
+    "snap",
+    "story",
+    "spotlight",
+    "lens",
+    "ar",
+    "creator",
+    "scoring",
+    "brand",
+    "safety"
+  ],
+  "license": "MIT",
+  "name": "snapmind",
+  "repository": "https://github.com/serayudigital/snapmind",
+  "version": "1.0.0"
+}

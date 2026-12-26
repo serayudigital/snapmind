@@ -1,0 +1,15 @@
+{
+  "layer": "retention",
+  "question": "Why do friends keep watching and replying week after week?",
+  "rules": [
+    "Retention here is closeness: replies, not only views",
+    "A rhythm followers can predict without being spammed",
+    "Streaks kept honestly or let go without guilt",
+    "Close-friends material stays close; public stays public"
+  ],
+  "signals": [
+    "replies per Story",
+    "exits mid-sequence",
+    "mutes and unfollows counted by hand"
+  ]
+}
